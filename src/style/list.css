@@ -1,0 +1,72 @@
+.task-list{
+    display: grid;
+    gap: 1px;
+    list-style: none;
+    padding: 0;
+    margin: 20px;
+    grid-template-columns: 100px 50px 1fr 2fr 200px; 
+    border: 1px solid #ccc;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.4); ;
+}
+
+.list-header{
+    font-weight: bold;
+    padding: 10px;
+    background-color: #337ab7; 
+    color: white; 
+    text-align: center;
+    display: block; 
+    border-bottom: 1px solid #ccc;
+}
+
+.list-item-cell {
+    padding: 10px;
+    background-color: #f9f9f9; 
+    border: none; 
+    border-bottom: 1px solid #eee; 
+
+    display: block; 
+}
+
+.no-tasks-message {
+    grid-column: 1 / -1;
+    padding: 20px;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.Delete-item {
+    width: 50%;
+    padding: 6px;
+    background-color: red; 
+    color: white; 
+    border: none; 
+    border-radius: 3px; 
+    cursor: pointer; 
+    font-size: 14px;
+}
+.Delete-item:hover {
+    background-color: #c9302c; 
+}
+.update-item{
+    width: 50%;
+    padding: 6px;
+    background-color: rgb(11, 164, 11); 
+    color: white; 
+    border: none; 
+    border-radius: 3px; 
+    cursor: pointer; 
+    font-size: 14px;
+    margin-left: 10px;
+    text-decoration: none;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.update-item:hover {
+    background-color: rgb(5, 96, 5); 
+}
+
+.Delete-multiple{
+    width: 100px;
+    margin-left: 20px;
+}

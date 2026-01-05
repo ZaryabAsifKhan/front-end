@@ -1,0 +1,14 @@
+.link{
+    text-decoration: none;
+    color: rgb(72, 72, 236);
+    display:inline-block;
+    margin: 5px;
+}
+.link:hover{
+    text-decoration: underline;
+    color: darkblue;
+}
+
+p{
+    text-align: center;
+}
